@@ -1,5 +1,8 @@
 # Infiniminer - The Voxel Mining Game that Inspired Minecraft
 
+
+![infiniminer-source-code Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains the full source code for **Infiniminer**, an open-source, block-based multiplayer sandbox game developed by **Zach Barth** (Zachtronics Industries). Released in 2009, Infiniminer introduced the core concept of a procedurally generated voxel world where players could dig and build. Its source code became public after the developer discontinued the project, directly leading to the creation and early architecture of **Minecraft**.
 
