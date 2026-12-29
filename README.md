@@ -1,7 +1,28 @@
 # Infiniminer - The Voxel Mining Game that Inspired Minecraft
 
-
 ![infiniminer-source-code Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (C#/HLSL)"]
+        UI["InfiniminerServer.cs, InfiniminerServer.cs"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["Point3D"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Overview
 This repository contains the full source code for **Infiniminer**, an open-source, block-based multiplayer sandbox game developed by **Zach Barth** (Zachtronics Industries). Released in 2009, Infiniminer introduced the core concept of a procedurally generated voxel world where players could dig and build. Its source code became public after the developer discontinued the project, directly leading to the creation and early architecture of **Minecraft**.
